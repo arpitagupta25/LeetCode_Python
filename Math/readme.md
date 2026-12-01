@@ -7,8 +7,9 @@ Problems Completed
 - [x] Palindrome Number
 - [x] Stone Game
 - [x] Fizz Buzz
+- [x] Ugly Number III
 
 
 Progress
 
-5 / 25
+6 / 25
